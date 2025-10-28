@@ -1,0 +1,12 @@
+1. What is the difference between readyState and status in XMLHttpRequest?
+- readyState represents the state of the XMLHttpRequest, showing the progress of the request. 
+  It ranges from 0 to 4 0: UNSENT, 1: OPENED, 2: HEADERS_RECEIVED, 3: LOADING, 4: DONE.
+- status represents the HTTP response code from the server.
+
+2. How can you make the request asynchronous?
+- You can make an XMLHttpRequest asynchronous by setting the third parameter of the .open() method to true.S
+  Setting it to true means the code continues executing without waiting for the server’s response.
+
+3. Why is asynchronous communication recommended for web applications?
+- Asynchronous communication allows the browser to continue running other scripts or responding to user actions while waiting for the server response.
+- It improves performance, user experience, and prevents the web page from freezing or becoming unresponsive.
